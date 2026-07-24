@@ -1,0 +1,20 @@
+README.md
+  s_3fc29bcd2b0674::t_4518f764791e22 699-713
+  s_3fc29bcd2b0674::t_37eaecf74e7ef1 697-698
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "058cc472aec9c6816b00c131b51f4196506a8034",
+  "prompts": {},
+  "sessions": {
+    "s_3fc29bcd2b0674": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f918f-ba33-7c80-828f-dd7505ce3c71",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "Glenn Sonna <kenpachi.os@gmail.com>"
+    }
+  }
+}
